@@ -12,6 +12,9 @@ Sou Lucas Simão, estudante de Engenharia de Software na PUCRS. Desde cedo tenho
   <a href="mailto:novellysimaolucas@gmail.com" style="text-decoration:none; margin-left:6px;">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
+  <a href="https://discord.com/users/448626318838595595" style="text-decoration:none; margin-left:6px;">
+    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
+  </a>
 </div>
 
 ---
@@ -37,7 +40,7 @@ Sou Lucas Simão, estudante de Engenharia de Software na PUCRS. Desde cedo tenho
 <br/>
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:9ca3af,100:f8fafc&height=2&section=header&reversal=true" alt="divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:9ca3af,100:f8fafc&height=1&section=header&reversal=true" alt="divider" />
 
 ### 🎯 Sobre
 
@@ -46,7 +49,7 @@ Sou Lucas Simão, estudante de Engenharia de Software na PUCRS. Desde cedo tenho
 - 🛠️ Interesse em desenvolvimento de software, integração de sistemas e soluções eficientes
 
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:9ca3af,100:f8fafc&height=2&section=header&reversal=true" alt="divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:9ca3af,100:f8fafc&height=1&section=header&reversal=true" alt="divider" />
 
 ### 📊 Estatísticas
 
